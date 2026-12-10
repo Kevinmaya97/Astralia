@@ -1,0 +1,50 @@
+{
+  "es": {
+    "majorNames": ["El Loco", "El Mago", "La Sacerdotisa", "La Emperatriz", "El Emperador", "El Hierofante", "Los Enamorados", "El Carro", "La Fuerza", "El Ermitaño", "La Rueda de la Fortuna", "La Justicia", "El Colgado", "La Muerte", "La Templanza", "El Diablo", "La Torre", "La Estrella", "La Luna", "El Sol", "El Juicio", "El Mundo"],
+    "majorThemes": ["un comienzo abierto", "la iniciativa consciente", "la intuición silenciosa", "el cuidado creativo", "la estructura responsable", "la tradición compartida", "la elección desde los valores", "el movimiento decidido", "la valentía amable", "la búsqueda interior", "los ciclos del cambio", "el equilibrio y la responsabilidad", "una nueva perspectiva", "el cierre que transforma", "la moderación paciente", "los apegos que limitan", "una estructura que se replantea", "la esperanza serena", "la incertidumbre y la imaginación", "la claridad y la alegría", "una llamada a revisar", "la integración de un camino"],
+    "suits": ["Copas", "Espadas", "Bastos", "Oros"],
+    "suitThemes": ["emociones y vínculos", "ideas y decisiones", "energía y acción", "recursos y cuidado material"],
+    "ranks": ["As", "Dos", "Tres", "Cuatro", "Cinco", "Seis", "Siete", "Ocho", "Nueve", "Diez", "Sota", "Caballero", "Reina", "Rey"],
+    "rankThemes": ["una posibilidad nueva", "la cooperación", "el crecimiento", "la estabilidad", "un desafío", "el intercambio", "la evaluación", "el movimiento", "la madurez", "un ciclo completo", "la curiosidad", "la búsqueda", "la escucha", "la dirección"]
+  },
+  "en": {
+    "majorNames": ["The Fool", "The Magician", "The High Priestess", "The Empress", "The Emperor", "The Hierophant", "The Lovers", "The Chariot", "Strength", "The Hermit", "Wheel of Fortune", "Justice", "The Hanged Man", "Death", "Temperance", "The Devil", "The Tower", "The Star", "The Moon", "The Sun", "Judgement", "The World"],
+    "majorThemes": ["an open beginning", "conscious initiative", "quiet intuition", "creative care", "responsible structure", "shared tradition", "a choice guided by values", "purposeful movement", "gentle courage", "an inner search", "the cycles of change", "balance and responsibility", "a new perspective", "an ending that transforms", "patient moderation", "limiting attachments", "a structure under review", "quiet hope", "uncertainty and imagination", "clarity and joy", "a call to review", "the integration of a journey"],
+    "suits": ["Cups", "Swords", "Wands", "Pentacles"],
+    "suitThemes": ["emotions and bonds", "ideas and decisions", "energy and action", "resources and material care"],
+    "ranks": ["Ace", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Page", "Knight", "Queen", "King"],
+    "rankThemes": ["a new possibility", "cooperation", "growth", "stability", "a challenge", "exchange", "assessment", "movement", "maturity", "a complete cycle", "curiosity", "a search", "listening", "direction"]
+  },
+  "pt": {
+    "majorNames": ["O Louco", "O Mago", "A Sacerdotisa", "A Imperatriz", "O Imperador", "O Hierofante", "Os Enamorados", "O Carro", "A Força", "O Eremita", "A Roda da Fortuna", "A Justiça", "O Enforcado", "A Morte", "A Temperança", "O Diabo", "A Torre", "A Estrela", "A Lua", "O Sol", "O Julgamento", "O Mundo"],
+    "majorThemes": ["um começo aberto", "a iniciativa consciente", "a intuição silenciosa", "o cuidado criativo", "a estrutura responsável", "a tradição compartilhada", "a escolha por valores", "o movimento decidido", "a coragem gentil", "a busca interior", "os ciclos da mudança", "o equilíbrio e a responsabilidade", "uma nova perspectiva", "o fim que transforma", "a moderação paciente", "os apegos limitantes", "uma estrutura a repensar", "a esperança serena", "a incerteza e a imaginação", "a clareza e a alegria", "um convite a rever", "a integração do caminho"],
+    "suits": ["Copas", "Espadas", "Paus", "Ouros"],
+    "suitThemes": ["emoções e vínculos", "ideias e decisões", "energia e ação", "recursos e cuidado material"],
+    "ranks": ["Ás", "Dois", "Três", "Quatro", "Cinco", "Seis", "Sete", "Oito", "Nove", "Dez", "Valete", "Cavaleiro", "Rainha", "Rei"],
+    "rankThemes": ["uma nova possibilidade", "a cooperação", "o crescimento", "a estabilidade", "um desafio", "a troca", "a avaliação", "o movimento", "a maturidade", "um ciclo completo", "a curiosidade", "a busca", "a escuta", "a direção"]
+  },
+  "fr": {
+    "majorNames": ["Le Mat", "Le Bateleur", "La Papesse", "L'Impératrice", "L'Empereur", "Le Pape", "L'Amoureux", "Le Chariot", "La Force", "L'Ermite", "La Roue de Fortune", "La Justice", "Le Pendu", "La Mort", "Tempérance", "Le Diable", "La Maison Dieu", "L'Étoile", "La Lune", "Le Soleil", "Le Jugement", "Le Monde"],
+    "majorThemes": ["un début ouvert", "l'initiative consciente", "l'intuition silencieuse", "le soin créatif", "une structure responsable", "une tradition partagée", "un choix guidé par les valeurs", "un mouvement décidé", "un courage doux", "une recherche intérieure", "les cycles du changement", "l'équilibre et la responsabilité", "un nouveau regard", "une fin qui transforme", "la modération patiente", "les attachements limitants", "une structure à revoir", "l'espoir serein", "l'incertitude et l'imagination", "la clarté et la joie", "un appel à reconsidérer", "l'intégration d'un chemin"],
+    "suits": ["Coupes", "Épées", "Bâtons", "Deniers"],
+    "suitThemes": ["les émotions et les liens", "les idées et les décisions", "l'énergie et l'action", "les ressources et les besoins matériels"],
+    "ranks": ["As", "Deux", "Trois", "Quatre", "Cinq", "Six", "Sept", "Huit", "Neuf", "Dix", "Valet", "Chevalier", "Reine", "Roi"],
+    "rankThemes": ["une nouvelle possibilité", "la coopération", "la croissance", "la stabilité", "un défi", "l'échange", "l'évaluation", "le mouvement", "la maturité", "un cycle complet", "la curiosité", "une quête", "l'écoute", "la direction"]
+  },
+  "de": {
+    "majorNames": ["Der Narr", "Der Magier", "Die Hohepriesterin", "Die Herrscherin", "Der Herrscher", "Der Hierophant", "Die Liebenden", "Der Wagen", "Die Kraft", "Der Eremit", "Das Rad des Schicksals", "Die Gerechtigkeit", "Der Gehängte", "Der Tod", "Die Mäßigkeit", "Der Teufel", "Der Turm", "Der Stern", "Der Mond", "Die Sonne", "Das Gericht", "Die Welt"],
+    "majorThemes": ["einen offenen Anfang", "bewusste Initiative", "stille Intuition", "kreative Fürsorge", "verantwortliche Struktur", "geteilte Tradition", "eine wertgeleitete Wahl", "entschlossene Bewegung", "sanften Mut", "eine innere Suche", "die Kreisläufe des Wandels", "Ausgleich und Verantwortung", "eine neue Sichtweise", "einen verwandelnden Abschluss", "geduldige Mäßigung", "begrenzende Bindungen", "eine hinterfragte Struktur", "ruhige Hoffnung", "Unsicherheit und Fantasie", "Klarheit und Freude", "einen Aufruf zur Prüfung", "die Verbindung eines Weges"],
+    "suits": ["Kelche", "Schwerter", "Stäbe", "Münzen"],
+    "suitThemes": ["Gefühle und Beziehungen", "Ideen und Entscheidungen", "Energie und Handeln", "Ressourcen und materielle Fürsorge"],
+    "ranks": ["Ass", "Zwei", "Drei", "Vier", "Fünf", "Sechs", "Sieben", "Acht", "Neun", "Zehn", "Bube", "Ritter", "Königin", "König"],
+    "rankThemes": ["eine neue Möglichkeit", "Zusammenarbeit", "Wachstum", "Stabilität", "eine Herausforderung", "Austausch", "Abwägung", "Bewegung", "Reife", "einen vollen Zyklus", "Neugier", "eine Suche", "Zuhören", "Richtung"]
+  },
+  "it": {
+    "majorNames": ["Il Matto", "Il Mago", "La Papessa", "L'Imperatrice", "L'Imperatore", "Il Papa", "Gli Amanti", "Il Carro", "La Forza", "L'Eremita", "La Ruota della Fortuna", "La Giustizia", "L'Appeso", "La Morte", "La Temperanza", "Il Diavolo", "La Torre", "La Stella", "La Luna", "Il Sole", "Il Giudizio", "Il Mondo"],
+    "majorThemes": ["un inizio aperto", "l'iniziativa consapevole", "l'intuizione silenziosa", "la cura creativa", "una struttura responsabile", "la tradizione condivisa", "una scelta guidata dai valori", "il movimento deciso", "il coraggio gentile", "una ricerca interiore", "i cicli del cambiamento", "equilibrio e responsabilità", "una nuova prospettiva", "una fine che trasforma", "la moderazione paziente", "i legami limitanti", "una struttura da rivedere", "la speranza serena", "l'incertezza e l'immaginazione", "la chiarezza e la gioia", "un invito a rivedere", "l'integrazione di un percorso"],
+    "suits": ["Coppe", "Spade", "Bastoni", "Denari"],
+    "suitThemes": ["emozioni e legami", "idee e decisioni", "energia e azione", "risorse e cura materiale"],
+    "ranks": ["Asso", "Due", "Tre", "Quattro", "Cinque", "Sei", "Sette", "Otto", "Nove", "Dieci", "Fante", "Cavaliere", "Regina", "Re"],
+    "rankThemes": ["una nuova possibilità", "la cooperazione", "la crescita", "la stabilità", "una sfida", "lo scambio", "la valutazione", "il movimento", "la maturità", "un ciclo completo", "la curiosità", "una ricerca", "l'ascolto", "la direzione"]
+  }
+}

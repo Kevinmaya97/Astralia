@@ -1,0 +1,4 @@
+storeFile=astralia-upload.jks
+storePassword=REPLACE_WITH_SECRET
+keyAlias=astralia-upload
+keyPassword=REPLACE_WITH_SECRET
